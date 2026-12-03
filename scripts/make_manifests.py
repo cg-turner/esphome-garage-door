@@ -72,7 +72,7 @@ def one_variant(fw_root, slug, fallback_family):
             "md5": hashlib.md5(ota.read_bytes()).hexdigest(),
             "path": f"firmware/{slug}/{ota.name}",
             "summary": f"Self-hosted build {{version}} ({family})",
-            "release_url": "https://github.com/CGNSChris/esphome-garage-door",
+            "release_url": "https://github.com/cg-turner/esphome-garage-door",
         },
     }
     return webtools_build, ota_build

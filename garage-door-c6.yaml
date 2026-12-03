@@ -101,12 +101,12 @@ substitutions:
 
   # --- Build / OTA -------------------------------------------------------------
   project_version: "2026.8.1"
-  ota_update_url: "https://cgnschris.github.io/esphome-garage-door/manifest.json"
+  ota_update_url: "https://cg-turner.github.io/esphome-garage-door/manifest.json"
 
 # Adoption pulls from THIS fork — never Athom's manifest (their W3 trap:
 # installing from an upstream manifest silently reverts pins and logic).
 dashboard_import:
-  package_import_url: github://CGNSChris/esphome-garage-door/garage-door-c6.yaml@main
+  package_import_url: github://cg-turner/esphome-garage-door/garage-door-c6.yaml@main
   import_full_config: false
 
 packages:
