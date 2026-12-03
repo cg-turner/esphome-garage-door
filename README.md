@@ -56,7 +56,7 @@ What to order and why this part: [docs/bom.md](docs/bom.md).
    If you keep both files, edit them **both** — the CI parity check fails if
    any non-board value differs.
 2. First flash by USB: `esphome run <your-entry-point>.yaml`, or use the
-   [hosted web flasher](https://cgnschris.github.io/esphome-garage-door/),
+   [hosted web flasher](https://cg-turner.github.io/esphome-garage-door/),
    which detects which chip you plugged in and flashes the matching image.
 3. Calibrate: [docs/calibration.md](docs/calibration.md) — determines
    `opener_cycle_mode`, `open_duration`, `close_duration`.
